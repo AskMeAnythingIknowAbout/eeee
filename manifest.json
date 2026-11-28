@@ -8,6 +8,7 @@
     }
   ],
   "main": "index.js",
+  "hash": "none",
   "vendetta": {
     "icon": "ic_voice_channel_24px"
   }
