@@ -1,6 +1,6 @@
 {
   "name": "VC Status",
-  "description": "Set or clear your current voice channel's status via /vcstatus.",
+  "description": "Set or clear your current voice channel status via /vcstatus.",
   "authors": [
     {
       "name": "You",
